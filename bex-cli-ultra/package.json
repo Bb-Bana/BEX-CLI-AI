@@ -1,0 +1,43 @@
+{
+  "name": "bex-cli-ultra",
+  "version": "1.7.0",
+  "description": "BEX CLI ULTRA \u2014 agentic terminal assistant with approvals, checkpoints and specialist workflows",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "bex": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check doctor.js && node --check mcp-files-server.js && node --check src/harness.js && node --check src/tools.js && node --check src/ui.js && node --check src/desktop.js && node --check src/assistant.js && node --check src/toolkit.js",
+    "doctor": "node doctor.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.2.0",
+    "dotenv": "^16.4.1",
+    "express": "^5.2.1",
+    "mime-types": "^2.1.35",
+    "open": "^10.0.3",
+    "openai": "^4.28.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "agent",
+    "gemini",
+    "deepseek",
+    "developer-tools"
+  ],
+  "peerDependencies": {
+    "puppeteer": ">=24"
+  },
+  "peerDependenciesMeta": {
+    "puppeteer": {
+      "optional": true
+    }
+  }
+}
